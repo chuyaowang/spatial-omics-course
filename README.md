@@ -42,7 +42,7 @@ Representative figures are demonstrated below for personal reference. Refer to t
 **A.** Cell types on the tissue section, provided in the data.  
 **B.** Ligand-receptor (LR) analysis (with `stlearn` and connectomeDB). The top 500 LR pairs (X) ranked by the number of significant spots (Y) is shown.  
 **C.** The LR pair with the highest number of significant spots is `CXCL12_ITGAV`. Its LR scores (panel 1), p values (panel 2), adjusted p values (panel 3), and -log10 of adjusted p values (panel 4) on the spots of tissue section are displayed.  
-> *The interaction between CXCL12 (also known as SDF-1) and ITGAV (Integrin Subunit Alpha V, typically part of $\alpha_v\beta_3$ or $\alpha_v\beta_5$) plays a critical role in cellular adhesion, migration, and survival, particularly within the tumor microenvironment and hematopoietic system. See [reference](https://www.nature.com/articles/ncomms13500)*.  
+> *The interaction between CXCL12 (also known as SDF-1) and ITGAV (Integrin Subunit Alpha V, typically part of $ \alpha_v\beta_3 $ or $ \alpha_v\beta_5 $) plays a critical role in cellular adhesion, migration, and survival, particularly within the tumor microenvironment and hematopoietic system. See [reference](https://www.nature.com/articles/ncomms13500)*.  
 
 **D.** Filtering for only the significant spots and displaying on tissue slide. Color encodes ligand expression, receptor expression, or both. Cell types of the spots are also labeled. Result shows that stroma cells express CXCL12, and basal-like cells express ITGAV.  
 **E.** With LR interactions and their significance, we can analyze cell-cell communication. The chord diagram visualizes communication between different cell types.  
@@ -58,8 +58,8 @@ Representative figures are demonstrated below for personal reference. Refer to t
 **A.** Visualization of the data and cell types with UMAP dimension reduction (`monocle3`).  
 **B.** Visualization of genes that vary in expression during embryo development.  
 **C.** Assign cells into clusters in the UMAP space. Each cluster will become a separate trajectory.  
-**D.** Development trajectories inferred for the cells.
-**E.** Predicted pseudotime of development
+**D.** Development trajectories inferred for the cells.  
+**E.** Predicted pseudotime of development.  
 **F.** Some identified differentially expressed genes along the development trajectory.  
 
 ---

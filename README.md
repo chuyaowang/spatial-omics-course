@@ -56,10 +56,9 @@ Representative figures are demonstrated below for personal reference. Refer to t
 ![Figure 4](assets/figure_4.png)
 
 **A.** Visualization of the data and cell types with UMAP dimension reduction (`monocle3`).  
-**B.** Visualization of genes that vary in expression during embryo development.  
-**C.** Assign cells into clusters in the UMAP space. Each cluster will become a separate trajectory.  
-**D.** Development trajectories inferred for the cells.  
-**E.** Predicted pseudotime of development.  
-**F.** Some identified differentially expressed genes along the development trajectory.  
+**B.** Assigning cells into clusters in the UMAP space. Each cluster will become a separate trajectory.  
+**C.** Development trajectories inferred for the cells.  
+**D.** Predicted pseudotime of development.  
+**E, F.** A few identified differentially expressed genes along the development trajectory.  
 
 ---

@@ -1,6 +1,6 @@
 # Single Cell and Spatial Transcriptomics Data Analysis
 
-This repository contains my jupyter notebooks for the Spatial Omics Data Analysis course hosted by CNGB between Sept. 2023 - Dec. 2023.
+This repository contains my jupyter notebooks for the Spatial Omics Data Analysis course hosted by [CNGB](https://db.cngb.org/) and [BGI](https://www.bgi.com/global) between Sept. 2023 - Dec. 2023.
 
 ## Course structure
 
@@ -42,7 +42,7 @@ Representative figures are demonstrated below for personal reference. Refer to t
 **A.** Cell types on the tissue section, provided in the data.  
 **B.** Ligand-receptor (LR) analysis (with `stlearn` and connectomeDB). The top 500 LR pairs (X) ranked by the number of significant spots (Y) is shown.  
 **C.** The LR pair with the highest number of significant spots is `CXCL12_ITGAV`. Its LR scores (panel 1), p values (panel 2), adjusted p values (panel 3), and -log10 of adjusted p values (panel 4) on the spots of tissue section are displayed.  
-> *The interaction between CXCL12 (also known as SDF-1) and ITGAV (Integrin Subunit Alpha V, typically part of $ \alpha_v\beta_3 $ or $ \alpha_v\beta_5 $) plays a critical role in cellular adhesion, migration, and survival, particularly within the tumor microenvironment and hematopoietic system. See [reference](https://www.nature.com/articles/ncomms13500)*.  
+> *The interaction between CXCL12 (also known as SDF-1) and ITGAV (Integrin Subunit Alpha V, typically part of $`\alpha_v\beta_3`$ or $`\alpha_v\beta_5`$) plays a critical role in cellular adhesion, migration, and survival, particularly within the tumor microenvironment and hematopoietic system. See [reference](https://www.nature.com/articles/ncomms13500)*.  
 
 **D.** Filtering for only the significant spots and displaying on tissue slide. Color encodes ligand expression, receptor expression, or both. Cell types of the spots are also labeled. Result shows that stroma cells express CXCL12, and basal-like cells express ITGAV.  
 **E.** With LR interactions and their significance, we can analyze cell-cell communication. The chord diagram visualizes communication between different cell types.  
